@@ -1,8 +1,8 @@
-# BidSure AI — Frontend Prototype
+# BidSure frontend guide
 
-**AI-Powered Integrated Bid Compliance Verification Platform for GeM Procurement**
+[Project overview and implementation status](../README.md)
 
-BidSure AI is an academic frontend prototype that demonstrates how a procurement team might organize tender information, bid submissions, document metadata, sample compliance checks, review flags, reports, and officer decisions.
+BidSure is an academic frontend prototype that demonstrates how a procurement team might organize tender information, bid submissions, document metadata, sample compliance checks, review flags, reports, and officer decisions.
 
 > **Prototype notice:** This is not an official GeM product and is not affiliated with or endorsed by the Government of India or GeM. All supplier/tender records are fictional. No backend, database, OCR engine, AI model, official procurement communication, or GeM integration is implemented.
 
@@ -103,7 +103,7 @@ Seeded fictional data is defined in src/data/mockData.ts. Shared local state is 
 4. Keep API base URLs in an environment variable such as VITE_API_BASE_URL; never put secrets or service credentials in frontend environment variables.
 5. Send files only to an authenticated backend endpoint with appropriate size/type checks, malware scanning, retention policy, and access controls.
 6. Treat AI/OCR outputs as reviewable suggestions. Store evidence references and model/rule versions server-side and preserve human decision authority.
-7. Add tests, loading/error states, server-side validation, security review, accessibility checks, and CI before production use.
+7. Add tests, loading/error states, server-side validation, security review, accessibility checks, and broader CI coverage before production use.
 
 ## Scripts
 
